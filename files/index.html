@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XPD Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html">XPD Shop</a>
+            <div class="navprofile" id="cart-trigger">
+                <p class="profile-name">ກະຕ່າ</p>
+                <div class="cart">
+                    <i class="fas fa-cart-shopping"></i>
+                    <div class="cart-count">0</div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="sidebar">
+            <input type="text" class="search" placeholder="ຄົ້ນຫາສິນຄ້າ...">
+            <a href="#" class="sidebar-items">ສິນຄ້າທັງໝົດ</a>
+            <a href="#" class="sidebar-items">Keyboard</a>
+            <a href="#" class="sidebar-items">Mouse</a>
+            <a href="#" class="sidebar-items">Speaker</a>
+            <a href="#" class="sidebar-items">Headphone</a>
+            <a href="#" class="sidebar-items">ThumbDrive</a>
+        </div>
+        <div class="product" id="product-container"></div>
+    </div>
+
+    <!-- Detail Modal -->
+    <div class="modal" id="detail-modal">
+        <div class="modal-bg"></div>
+        <div class="modal-card modal-card-detail">
+            <img src="" class="modal-img" alt="Product Image">
+            <div class="detail">
+                <h2>Product Name</h2>
+                <p>Description</p>
+                <p>Price: 0 kips</p>
+                <div class="btn-container">
+                    <button class="close-btn">ປິດ</button>
+                    <button class="btn-add-cart">ເພີ່ມລົງກະຕ່າ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cart-modal">
+        <div class="modal-bg"></div>
+        <div class="modal-card">
+            <h2><i class="fas fa-cart-shopping" style="color:#f96d00;margin-right:10px;"></i>ກະຕ່າສິນຄ້າ</h2>
+            <div class="cart-list"></div>
+            <!-- Summary + promo injected here by JS -->
+            <div class="btn-container">
+                <button class="close-btn">ປິດ</button>
+                <button class="btn-checkout-open" id="btn-open-checkout">ສັ່ງຊື້ <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout / Customer Info Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-bg"></div>
+        <div class="modal-card checkout-modal-card">
+            <h2><i class="fa-solid fa-user" style="color:#f96d00;margin-right:10px;"></i>ຂໍ້ມູນການສັ່ງຊື້</h2>
+
+            <div class="checkout-summary" id="checkout-summary"></div>
+
+            <div class="checkout-form">
+                <label>ຊື່-ນາມສະກຸນ <span style="color:red">*</span></label>
+                <input type="text" id="input-name" placeholder="ກະລຸນາປ້ອນຊື່ຂອງທ່ານ">
+
+                <label>ເບີໂທ <span style="color:red">*</span></label>
+                <input type="tel" id="input-tel" placeholder="020xxxxxxxx">
+
+                <label>ທີ່ຢູ່ / ສະຖານທີ່ຈັດສົ່ງ <span style="color:red">*</span></label>
+                <input type="text" id="input-loc" placeholder="ບ້ານ, ເມືອງ, ແຂວງ">
+            </div>
+
+            <div class="btn-container">
+                <button class="close-btn" id="btn-back-to-cart"><i class="fa-solid fa-arrow-left"></i> ກັບ</button>
+                <button class="btn-add-cart" id="btn-confirm-order"><i class="fa-solid fa-check"></i> ຢືນຢັນການສັ່ງຊື້</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
